@@ -1,0 +1,27 @@
+starting-shards: 2
+max-shards: 5
+# Shards needed for the ultimate
+ultimate-shards: 5
+
+# Deliberately high-impact KitPvP tuning for all normal Rift abilities.
+ability-power: 2.0
+
+tier-two:
+  power: 1.4        # damage, range and duration multiplier
+  cooldown: 0.65    # cooldown multiplier
+
+# Minutes before the same killer can steal from the same victim again
+same-victim-minutes: 30
+
+instability:
+  decay-per-second: 2.0
+  overcharge-at: 70
+  overcharge-power: 1.5
+  backfire-chance: 0.25
+
+tear:
+  enabled: true
+  every-minutes: 45
+  radius: 500          # blocks from world spawn
+  capture-seconds: 30
+  lasts-seconds: 300
